@@ -1,10 +1,6 @@
 {
-  "buildCommand": "echo 'Build complete'",
-  "outputDirectory": ".",
-  "rewrites": [
-    {
-      "source": "/(.*)",
-      "destination": "/index.html"
-    }
-  ]
+  "framework": "nextjs",
+  "functions": {
+    "app/api/grade/route.ts": { "maxDuration": 60 }
+  }
 }
